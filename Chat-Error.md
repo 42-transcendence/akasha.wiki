@@ -9,6 +9,7 @@
 1. **ERROR_ACCOUNT_BAN**: 당신은 방에 입장할 수 없습니다. (계정의 활동정지의 의미)
 1. **ERROR_NO_ROOM**: 존재하지 않는 방입니다.
 1. **ERROR_ALREADY_MEMBER**: 이미 들어와 있는 방입니다.
+1. **ERROR_RESTRICTED**: 공개된 방이 아닙니다.
 1. **ERROR_WRONG_PASSWORD**: 비밀번호가 틀렸습니다.
 1. **ERROR_EXCEED_LIMIT**: 꽉찬 방입니다.
 1. **ERROR_CHAT_BANNED**: 방에서 정지당했습니다. [이유도 bans에 포함]
